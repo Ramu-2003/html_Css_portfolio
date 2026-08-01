@@ -1,0 +1,630 @@
+.logo-s {
+    animation-name: logo-s;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes logo-s {
+    0% {
+        font-family: 'Bebas Neue', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #ff1744;
+    }
+
+    10% {
+        font-family: 'Cinzel', serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #e53935;
+    }
+
+    20% {
+        font-family: 'Fredoka One', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #ff5252;
+    }
+
+    30% {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #d50000;
+    }
+
+    40% {
+        font-family: 'Fjalla One', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        color: #ff6d00;
+    }
+
+    50% {
+        font-family: 'Exo 2', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #ff1744;
+    }
+
+    60% {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #b71c1c;
+    }
+
+    70% {
+        font-family: 'Oswald', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        color: #ff5252;
+    }
+
+    80% {
+        font-family: 'Righteous', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #e53935;
+    }
+
+    90% {
+        font-family: 'Raleway', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #ff1744;
+    }
+}
+
+.logo-t {
+    animation-name: logo-t;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-delay: 0.4s;
+}
+
+@keyframes logo-t {
+    0% {
+        font-family: 'Exo 2', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #2979ff;
+    }
+
+    10% {
+        font-family: 'Righteous', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #0091ea;
+    }
+
+    20% {
+        font-family: 'Oswald', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        color: #00b0ff;
+    }
+
+    30% {
+        font-family: 'Raleway', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #2962ff;
+    }
+
+    40% {
+        font-family: 'Bebas Neue', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #0288d1;
+    }
+
+    50% {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #1565c0;
+    }
+
+    60% {
+        font-family: 'Cinzel', serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #40c4ff;
+    }
+
+    70% {
+        font-family: 'Fjalla One', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        color: #0091ea;
+    }
+
+    80% {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #2979ff;
+    }
+
+    90% {
+        font-family: 'Fredoka One', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #00b0ff;
+    }
+}
+
+.logo-e {
+    animation-name: logo-e;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-delay: 0.8s;
+}
+
+@keyframes logo-e {
+    0% {
+        font-family: 'Fredoka One', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #00e676;
+    }
+
+    10% {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #1de9b6;
+    }
+
+    20% {
+        font-family: 'Exo 2', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #00c853;
+    }
+
+    30% {
+        font-family: 'Righteous', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #69f0ae;
+    }
+
+    40% {
+        font-family: 'Oswald', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        color: #00bfa5;
+    }
+
+    50% {
+        font-family: 'Bebas Neue', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #00e676;
+    }
+
+    60% {
+        font-family: 'Fjalla One', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        color: #1b5e20;
+    }
+
+    70% {
+        font-family: 'Raleway', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #00e676;
+    }
+
+    80% {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #00c853;
+    }
+
+    90% {
+        font-family: 'Cinzel', serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #69f0ae;
+    }
+}
+
+.logo-n {
+    animation-name: logo-n;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-delay: 1.2s;
+}
+
+@keyframes logo-n {
+    0% {
+        font-family: 'Oswald', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        color: #d500f9;
+    }
+
+    10% {
+        font-family: 'Raleway', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #aa00ff;
+    }
+
+    20% {
+        font-family: 'Fjalla One', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        color: #e040fb;
+    }
+
+    30% {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #7c4dff;
+    }
+
+    40% {
+        font-family: 'Fredoka One', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #ea80fc;
+    }
+
+    50% {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #d500f9;
+    }
+
+    60% {
+        font-family: 'Bebas Neue', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #6200ea;
+    }
+
+    70% {
+        font-family: 'Cinzel', serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #b388ff;
+    }
+
+    80% {
+        font-family: 'Righteous', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #aa00ff;
+    }
+
+    90% {
+        font-family: 'Exo 2', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #e040fb;
+    }
+}
+
+.logo-o {
+    animation-name: logo-o;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-delay: 1.6s;
+}
+
+@keyframes logo-o {
+    0% {
+        font-family: 'Fjalla One', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        color: #ff6d00;
+    }
+
+    10% {
+        font-family: 'Cinzel', serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #ff9100;
+    }
+
+    20% {
+        font-family: 'Bebas Neue', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #ffab00;
+    }
+
+    30% {
+        font-family: 'Fredoka One', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #ffd600;
+    }
+
+    40% {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #ff6d00;
+    }
+
+    50% {
+        font-family: 'Oswald', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        color: #e65100;
+    }
+
+    60% {
+        font-family: 'Righteous', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #ff9100;
+    }
+
+    70% {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #ffab00;
+    }
+
+    80% {
+        font-family: 'Raleway', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #ffd600;
+    }
+
+    90% {
+        font-family: 'Exo 2', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #ff6d00;
+    }
+}
+
+.logo-dash {
+    animation-name: logo-dash;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-delay: 2.0s;
+}
+
+@keyframes logo-dash {
+    0% {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #cfd8dc;
+    }
+
+    10% {
+        font-family: 'Fredoka One', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #90a4ae;
+    }
+
+    20% {
+        font-family: 'Cinzel', serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #607d8b;
+    }
+
+    30% {
+        font-family: 'Bebas Neue', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #eceff1;
+    }
+
+    40% {
+        font-family: 'Righteous', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #b0bec5;
+    }
+
+    50% {
+        font-family: 'Exo 2', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #78909c;
+    }
+
+    60% {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #546e7a;
+    }
+
+    70% {
+        font-family: 'Fjalla One', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        color: #cfd8dc;
+    }
+
+    80% {
+        font-family: 'Oswald', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        color: #90a4ae;
+    }
+
+    90% {
+        font-family: 'Raleway', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #b0bec5;
+    }
+}
+
+.logo-a {
+    animation-name: logo-a;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-delay: 2.4s;
+}
+
+@keyframes logo-a {
+    0% {
+        font-family: 'Cinzel', serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #00e5ff;
+    }
+
+    10% {
+        font-family: 'Fjalla One', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        color: #1de9b6;
+    }
+
+    20% {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #00b8d4;
+    }
+
+    30% {
+        font-family: 'Exo 2', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #84ffff;
+    }
+
+    40% {
+        font-family: 'Righteous', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #006064;
+    }
+
+    50% {
+        font-family: 'Bebas Neue', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #00e5ff;
+    }
+
+    60% {
+        font-family: 'Fredoka One', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #00bcd4;
+    }
+
+    70% {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #80deea;
+    }
+
+    80% {
+        font-family: 'Oswald', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        color: #0097a7;
+    }
+
+    90% {
+        font-family: 'Raleway', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #00e5ff;
+    }
+}
+
+.logo-i {
+    animation-name: logo-i;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-delay: 2.8s;
+}
+
+@keyframes logo-i {
+    0% {
+        font-family: 'Raleway', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #ff4081;
+    }
+
+    10% {
+        font-family: 'Oswald', sans-serif;
+        font-style: normal;
+        font-weight: 700;
+        color: #f50057;
+    }
+
+    20% {
+        font-family: 'Montserrat', sans-serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #ff80ab;
+    }
+
+    30% {
+        font-family: 'Fjalla One', sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        color: #c51162;
+    }
+
+    40% {
+        font-family: 'Cinzel', serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #ff4081;
+    }
+
+    50% {
+        font-family: 'Fredoka One', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #e91e63;
+    }
+
+    60% {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-weight: 900;
+        color: #ff80ab;
+    }
+
+    70% {
+        font-family: 'Exo 2', sans-serif;
+        font-style: normal;
+        font-weight: 900;
+        color: #f50057;
+    }
+
+    80% {
+        font-family: 'Bebas Neue', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #ff4081;
+    }
+
+    90% {
+        font-family: 'Righteous', cursive;
+        font-style: normal;
+        font-weight: 400;
+        color: #c51162;
+    }
+}

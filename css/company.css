@@ -1,0 +1,365 @@
+.active-link {
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.cp-label {
+    font-family: 'Syne', sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #888;
+    margin-bottom: 14px;
+}
+
+.cp-img-slot {
+    width: 100%;
+    height: 100%;
+    background: #d8d4b8;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cp-icon-slot {
+    width: 56px;
+    height: 56px;
+    background: #d8d4b8;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cp-img-placeholder {
+    font-family: 'Syne', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #aaa;
+}
+
+.cp-hero {
+    width: 100vw;
+    min-height: 100vh;
+    background-color: #EDEACC;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 72px;
+    gap: 60px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.cp-hero-text {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.cp-hero-heading {
+    font-family: 'DM Serif Display', serif;
+    font-size: 68px;
+    font-weight: 400;
+    line-height: 1.05;
+    color: #1a1a1a;
+    letter-spacing: -1.5px;
+}
+
+.cp-hero-heading em {
+    font-style: italic;
+}
+
+.cp-hero-sub {
+    font-family: 'Syne', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #555;
+    line-height: 1.7;
+    max-width: 480px;
+}
+
+.cp-hero-img {
+    flex-shrink: 0;
+    width: 460px;
+    height: 500px;
+}
+
+.cp-mission {
+    width: 100vw;
+    background-color: #16140f;
+    padding: 100px 72px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cp-mission-inner {
+    max-width: 760px;
+    text-align: center;
+}
+
+.cp-mission .cp-label {
+    color: rgba(240, 237, 224, 0.45);
+}
+
+.cp-mission-heading {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 64px;
+    font-weight: 400;
+    color: #f0ede0;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    margin-bottom: 32px;
+}
+
+.cp-mission-body {
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    color: rgba(240, 237, 224, 0.65);
+    line-height: 1.85;
+}
+
+.cp-story {
+    width: 100vw;
+    background-color: #F2EFD8;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 100px 72px;
+    box-sizing: border-box;
+}
+
+.cp-story-img {
+    flex-shrink: 0;
+    width: 460px;
+    height: 400px;
+}
+
+.cp-story-text {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    max-width: 520px;
+}
+
+.cp-story-text h2 {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 46px;
+    font-weight: 400;
+    color: #1a1a1a;
+    line-height: 1.1;
+    letter-spacing: -0.5px;
+}
+
+.cp-story-text p {
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    color: #444;
+    line-height: 1.8;
+}
+
+.cp-values {
+    width: 100vw;
+    background-color: #EDEACC;
+    padding: 100px 72px;
+    box-sizing: border-box;
+}
+
+.cp-values-top {
+    margin-bottom: 64px;
+}
+
+.cp-values-heading {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 52px;
+    font-weight: 400;
+    color: #1a1a1a;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.cp-values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+}
+
+.cp-value-card {
+    background: #F2EFD8;
+    border: 1.5px solid #d8d4b8;
+    border-radius: 18px;
+    padding: 32px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+
+.cp-value-icon {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+}
+
+.cp-value-card h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    color: #1a1a1a;
+}
+
+.cp-value-card p {
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    font-size: 13.5px;
+    color: #555;
+    line-height: 1.75;
+}
+
+.cp-team {
+    width: 100vw;
+    background-color: #16140f;
+    padding: 100px 72px;
+    box-sizing: border-box;
+}
+
+.cp-team-top {
+    margin-bottom: 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cp-team-top .cp-label {
+    color: rgba(240, 237, 224, 0.45);
+}
+
+.cp-team-heading {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 52px;
+    font-weight: 400;
+    color: #f0ede0;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+
+.cp-team-sub {
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    color: rgba(240, 237, 224, 0.5);
+    line-height: 1.7;
+    max-width: 480px;
+}
+
+.cp-team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+}
+
+.cp-team-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cp-team-img-wrap {
+    width: 100%;
+    height: 280px;
+}
+
+.cp-team-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    color: #f0ede0;
+}
+
+.cp-team-role {
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    font-size: 13px;
+    color: rgba(240, 237, 224, 0.45);
+}
+
+.cp-cta {
+    width: 100vw;
+    min-height: 60vh;
+    background-color: #F2EFD8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 72px;
+    box-sizing: border-box;
+    gap: 28px;
+}
+
+.cp-cta-heading {
+    font-family: 'DM Serif Display', serif;
+    font-size: 64px;
+    font-weight: 400;
+    color: #1a1a1a;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+}
+
+.cp-cta-heading em {
+    font-style: italic;
+}
+
+.cp-cta-sub {
+    font-family: 'Syne', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: #555;
+    line-height: 1.6;
+    max-width: 460px;
+}
+
+.cp-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: #1a1a1a;
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 16px 36px;
+    border-radius: 12px;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.cp-cta-btn:hover {
+    background: #2e2e2e;
+    transform: translateY(-2px);
+}
+
+.cp-hero-img img,
+.cp-story-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    border-radius: 16px;
+}
+
+.cp-team-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    border-radius: 14px;
+}

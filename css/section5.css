@@ -1,0 +1,77 @@
+.section-5 {
+    width: 100vw;
+    min-height: 100vh;
+    background-color: #F7F4E4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 72px 64px;
+    box-sizing: border-box;
+    overflow: hidden;
+    position: relative;
+}
+
+.s5-top {
+    margin-bottom: 72px;
+}
+
+.s5-heading {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 62px;
+    font-weight: 400;
+    line-height: 1.05;
+    color: #1a1a1a;
+    letter-spacing: -1px;
+    max-width: 500px;
+}
+
+.s5-cards {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+}
+
+.s5-card-wrap {
+    position: relative;
+    width: 300px;
+    height: 360px;
+    flex-shrink: 0;
+}
+
+.s5-card-back {
+    position: absolute;
+    inset: 0;
+    border-radius: 18px;
+    border: 1.5px solid #c8c5a8;
+    background: transparent;
+}
+
+.s5-card-front {
+    position: absolute;
+    top: -10px;
+    left: -10px;
+    right: 10px;
+    bottom: 10px;
+    border-radius: 18px;
+    border: 1.5px solid #d8d4b8;
+    padding: 24px 22px;
+    background: #f5f2e4;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: background 0.25s ease, border-color 0.25s ease;
+    box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
+}
+
+.s5-card-wrap:hover .s5-card-front {
+    background: #b5f23d;
+    border-color: #9fd426;
+}
+
+.s5-quote {
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    font-size: 13.5px;
+    color: #1a1a1a;
+    line-height: 1.75;
+}
